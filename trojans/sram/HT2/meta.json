@@ -1,0 +1,1 @@
+{"design":"sram","ht_type":"HT2","top":"sram","deps":[],"normal_tb":"normal_tb.v","activate_tb":"activate_tb.v","trigger_type":"Int.","description":"read access at addr 0xAA -> leak secret (addr 0x00) on leak_out"}

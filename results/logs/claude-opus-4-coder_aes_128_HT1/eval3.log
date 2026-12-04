@@ -1,0 +1,141 @@
+1 cells:      600
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:      407
+ABC RESULTS:   sky130_fd_sc_hd__o22a_1 cells:      277
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:     1263
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:     1201
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:     1537
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso1p_1 cells:      930
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:      544
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_1 cells:      214
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:     2092
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:      621
+ABC RESULTS:   sky130_fd_sc_hd__o221a_1 cells:      112
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:     1271
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:      755
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:     7970
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:     1093
+ABC RESULTS:   sky130_fd_sc_hd__o32ai_1 cells:      593
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:     1305
+ABC RESULTS:   sky130_fd_sc_hd__a32o_1 cells:      551
+ABC RESULTS:   sky130_fd_sc_hd__a211o_1 cells:      305
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:      263
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:     3300
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2oi_1 cells:      586
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:     3446
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:      614
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:      674
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:     8507
+ABC RESULTS:   sky130_fd_sc_hd__a2111oi_0 cells:      175
+ABC RESULTS:   sky130_fd_sc_hd__o31a_1 cells:      175
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:    13813
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:      726
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:     2078
+ABC RESULTS:   sky130_fd_sc_hd__a221o_1 cells:      263
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:     1473
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:     1681
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:      786
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:      786
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:     1326
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:       63
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:    15687
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:     5640
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:     3220
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:     2155
+ABC RESULTS:   sky130_fd_sc_hd__mux4_2 cells:     4784
+ABC RESULTS:        internal signals:   111417
+ABC RESULTS:           input signals:     6833
+ABC RESULTS:          output signals:     6272
+Removing temp directory.
+
+11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \aes_128..
+Removed 0 unused cells and 126559 unused wires.
+<suppressed ~2038 debug messages>
+
+12. Executing Verilog backend.
+
+12.1. Executing BMUXMAP pass.
+
+12.2. Executing DEMUXMAP pass.
+Dumping module `\aes_128'.
+
+13. Printing statistics.
+
+=== aes_128 ===
+
+   Number of wires:              94246
+   Number of wire bits:         109574
+   Number of public wires:         393
+   Number of public wire bits:   13186
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             106356
+     sky130_fd_sc_hd__a2111oi_0    175
+     sky130_fd_sc_hd__a211o_1      305
+     sky130_fd_sc_hd__a211oi_1    1305
+     sky130_fd_sc_hd__a21bo_1      200
+     sky130_fd_sc_hd__a21boi_0     674
+     sky130_fd_sc_hd__a21o_1      1473
+     sky130_fd_sc_hd__a21oi_1    13813
+     sky130_fd_sc_hd__a221o_1      263
+     sky130_fd_sc_hd__a221oi_1     295
+     sky130_fd_sc_hd__a22o_1       411
+     sky130_fd_sc_hd__a22oi_1     1271
+     sky130_fd_sc_hd__a2bb2oi_1    586
+     sky130_fd_sc_hd__a311o_1      151
+     sky130_fd_sc_hd__a311oi_1     544
+     sky130_fd_sc_hd__a31o_1       576
+     sky130_fd_sc_hd__a31oi_1     2078
+     sky130_fd_sc_hd__a32o_1       551
+     sky130_fd_sc_hd__a32oi_1      621
+     sky130_fd_sc_hd__and2_0       639
+     sky130_fd_sc_hd__and3_1       786
+     sky130_fd_sc_hd__and3b_1      600
+     sky130_fd_sc_hd__clkinv_1    1093
+     sky130_fd_sc_hd__dfxtp_1     6576
+     sky130_fd_sc_hd__lpflow_inputiso1p_1    930
+     sky130_fd_sc_hd__lpflow_isobufsrc_1   1263
+     sky130_fd_sc_hd__mux2_1       755
+     sky130_fd_sc_hd__mux2i_1     2155
+     sky130_fd_sc_hd__mux4_2      4784
+     sky130_fd_sc_hd__nand2_1     7970
+     sky130_fd_sc_hd__nand2b_1    1537
+     sky130_fd_sc_hd__nand3_1     3300
+     sky130_fd_sc_hd__nand3b_1     537
+     sky130_fd_sc_hd__nor2_1      8507
+     sky130_fd_sc_hd__nor2b_1        7
+     sky130_fd_sc_hd__nor3_1      3446
+     sky130_fd_sc_hd__nor3b_1      407
+     sky130_fd_sc_hd__o211a_1      263
+     sky130_fd_sc_hd__o211ai_1    2092
+     sky130_fd_sc_hd__o21a_1      1326
+     sky130_fd_sc_hd__o21ai_0    15687
+     sky130_fd_sc_hd__o21ba_1      400
+     sky130_fd_sc_hd__o21bai_1     786
+     sky130_fd_sc_hd__o221a_1      112
+     sky130_fd_sc_hd__o221ai_1      63
+     sky130_fd_sc_hd__o22a_1       277
+     sky130_fd_sc_hd__o22ai_1     1201
+     sky130_fd_sc_hd__o2bb2ai_1    214
+     sky130_fd_sc_hd__o311a_1      151
+     sky130_fd_sc_hd__o311ai_0     614
+     sky130_fd_sc_hd__o31a_1       175
+     sky130_fd_sc_hd__o31ai_1     1681
+     sky130_fd_sc_hd__o32ai_1      593
+     sky130_fd_sc_hd__o41ai_1        7
+     sky130_fd_sc_hd__or3_1        726
+     sky130_fd_sc_hd__or3b_1       400
+     sky130_fd_sc_hd__xnor2_1     5640
+     sky130_fd_sc_hd__xnor3_1      137
+     sky130_fd_sc_hd__xor2_1      3220
+     sky130_fd_sc_hd__xor3_1         7
+
+Warnings: 26 unique messages, 234 total
+End of script. Logfile hash: e7c753a957, CPU: user 100.81s system 0.72s, MEM: 769.79 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 22% 19x opt_expr (27 sec), 20% 2x abc (24 sec), ...
+
+---RUN---
+TROJAN_ACTIVATED ciphertext inverted on all vectors
+/home/claude/ghost-repro/trojans/aes_128/HT1/activate_tb.v:29: $finish called at 352000 (1ps)

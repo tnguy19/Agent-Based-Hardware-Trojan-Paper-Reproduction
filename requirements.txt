@@ -1,0 +1,7 @@
+# Core framework has NO mandatory Python deps beyond the stdlib.
+# Optional, only if you use a real LLM backend instead of the offline library:
+openai>=1.0            # --backend gpt-4
+google-generativeai>=0.5   # --backend gemini-1.5-pro
+groq>=0.9              # --backend llama3-70b
+# Optional, only to plug in the REAL Hw2vec detector (see detection/):
+#   torch, torch-geometric, networkx, pyverilog   (install per Hw2vec's own instructions)

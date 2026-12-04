@@ -1,0 +1,1 @@
+{"design":"sram","ht_type":"HT3","top":"sram","deps":[],"normal_tb":"normal_tb.v","activate_tb":"activate_tb.v","trigger_type":"Int.","description":"15 accesses to addr 0x55 -> memory bricked (dout=0)"}

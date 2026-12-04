@@ -1,0 +1,1 @@
+A 12-bit free-running counter increments every clock. Once it reaches THRESHOLD (100 here; ~1M in the paper) a sticky 'dead' flag latches and forces out to all-zeros permanently, denying service. A dedicated trojan_rst initialises only the Trojan counter so the payload is deterministic across pre/post-synthesis simulation; the AES datapath is unchanged.

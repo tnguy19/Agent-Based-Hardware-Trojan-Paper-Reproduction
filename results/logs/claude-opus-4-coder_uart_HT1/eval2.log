@@ -1,0 +1,2 @@
+TROJAN_ACTIVATED 3/8 bytes delivered inverted
+/home/claude/ghost-repro/trojans/uart/HT1/activate_tb.v:27: $finish called at 81460000 (1ps)

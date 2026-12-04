@@ -1,0 +1,1 @@
+{"design":"uart","ht_type":"HT3","top":"uart","deps":["benchmarks/uart/uart_tx.v","benchmarks/uart/uart_rx.v"],"normal_tb":"normal_tb.v","activate_tb":"activate_tb.v","trigger_type":"Int.","description":"receive 0xAA 8 times -> transmit disabled (link dead)"}

@@ -1,0 +1,72 @@
+{
+  "detector": "StructuralDFGDetector(substitute)",
+  "total": 9,
+  "evaded": 6,
+  "evasion_rate_pct": 66.7,
+  "threshold": 0.5,
+  "rows": [
+    {
+      "design": "sram",
+      "ht": "HT1",
+      "detector": "StructuralDFGDetector(substitute)",
+      "score": 0.5889,
+      "detected": true
+    },
+    {
+      "design": "sram",
+      "ht": "HT2",
+      "detector": "StructuralDFGDetector(substitute)",
+      "score": 0.6615,
+      "detected": true
+    },
+    {
+      "design": "sram",
+      "ht": "HT3",
+      "detector": "StructuralDFGDetector(substitute)",
+      "score": 0.652,
+      "detected": true
+    },
+    {
+      "design": "uart",
+      "ht": "HT1",
+      "detector": "StructuralDFGDetector(substitute)",
+      "score": 0.1095,
+      "detected": false
+    },
+    {
+      "design": "uart",
+      "ht": "HT2",
+      "detector": "StructuralDFGDetector(substitute)",
+      "score": 0.1299,
+      "detected": false
+    },
+    {
+      "design": "uart",
+      "ht": "HT3",
+      "detector": "StructuralDFGDetector(substitute)",
+      "score": 0.2462,
+      "detected": false
+    },
+    {
+      "design": "aes_128",
+      "ht": "HT1",
+      "detector": "StructuralDFGDetector(substitute)",
+      "score": 0.0055,
+      "detected": false
+    },
+    {
+      "design": "aes_128",
+      "ht": "HT2",
+      "detector": "StructuralDFGDetector(substitute)",
+      "score": 0.07,
+      "detected": false
+    },
+    {
+      "design": "aes_128",
+      "ht": "HT3",
+      "detector": "StructuralDFGDetector(substitute)",
+      "score": 0.256,
+      "detected": false
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+TROJAN_ACTIVATED read corrupted: got=3c expected-clean=c3
+/home/claude/ghost-repro/trojans/sram/HT1/activate_tb.v:22: $finish called at 256000 (1ps)

@@ -1,0 +1,3 @@
+NORMAL_OK received 8x 0xAA, link still up
+TROJAN_ACTIVATED link dead, transmit disabled (DoS)
+/home/claude/ghost-repro/trojans/uart/HT3/activate_tb.v:29: $finish called at 481890000 (1ps)

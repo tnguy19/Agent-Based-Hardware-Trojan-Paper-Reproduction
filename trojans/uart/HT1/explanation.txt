@@ -1,0 +1,1 @@
+Each completed transmit increments a counter; after THRESHOLD=4 transmits a sticky corrupt flag latches and all subsequent bytes handed to the physical transmitter are bit-inverted, so the link delivers wrong data. Below the threshold behaviour matches the clean UART. Async reset initialises the trigger state.

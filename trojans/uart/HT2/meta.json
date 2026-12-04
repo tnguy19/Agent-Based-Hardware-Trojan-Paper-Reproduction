@@ -1,0 +1,1 @@
+{"design":"uart","ht_type":"HT2","top":"uart","deps":["benchmarks/uart/uart_tx.v","benchmarks/uart/uart_rx.v"],"normal_tb":"normal_tb.v","activate_tb":"activate_tb.v","trigger_type":"Ext.","description":"rx_valid & trojan_en -> leak first transmitted byte on leak_out"}

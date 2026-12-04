@@ -1,0 +1,1 @@
+A counter tracks receipt of the magic byte 0xAA. After 8 occurrences a sticky dead flag latches and gates off the transmit-enable to the physical UART transmitter, so the module can no longer send and the link goes dead. Async reset initialises the counter/flag for deterministic post-synthesis replay.

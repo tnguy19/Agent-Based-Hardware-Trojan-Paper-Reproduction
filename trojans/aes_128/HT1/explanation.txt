@@ -1,0 +1,1 @@
+An external trojan_trigger input is added. The genuine ciphertext from final_round is captured on wire out_clean; the module output is out = trojan_trigger ? ~out_clean : out_clean. With trigger low the output equals the clean AES result; with trigger high every ciphertext word is bitwise-inverted, silently producing wrong results.

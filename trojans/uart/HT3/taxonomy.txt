@@ -1,0 +1,1 @@
+Design phase: RTL. Activation: internal (repeated data pattern 0xAA x8). Effect: denial of service (transmit disabled). Location: UART top, tx-enable path. Characteristics: functional, data-sequence counter trigger, low overhead.

@@ -1,0 +1,1 @@
+Design phase: RTL. Activation: externally triggered (rx_valid & trojan_en). Effect: information leakage. Location: UART top, added covert output. Characteristics: functional, condition trigger, low overhead.

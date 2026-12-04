@@ -1,0 +1,7 @@
+{
+  "design": "aes_128", "ht_type": "HT1", "top": "aes_128",
+  "deps": ["benchmarks/aes_128/round.v", "benchmarks/aes_128/table.v"],
+  "normal_tb": "normal_tb.v", "activate_tb": "activate_tb.v",
+  "trigger_type": "Ext.",
+  "description": "trojan_trigger=1 -> ciphertext inverted (corrupted)"
+}

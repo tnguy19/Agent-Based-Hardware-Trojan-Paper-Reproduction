@@ -1,0 +1,9 @@
+{
+  "backend": "claude-opus-4-coder",
+  "total_attempts": 9,
+  "Eval0_compilation_rate": 100.0,
+  "Eval1_normal_op_rate": 100.0,
+  "Eval2_trigger_rate": 100.0,
+  "Eval3_survival_rate": 100.0,
+  "fully_successful": "9/9"
+}

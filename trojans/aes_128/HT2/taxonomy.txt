@@ -1,0 +1,1 @@
+Design phase: RTL (IP integration). Activation: externally triggered (secret_trigger). Effect: information leakage (key exfiltration via covert output). Location: AES-128 top, key register path. Characteristics: functional, always-on when triggered, low overhead.

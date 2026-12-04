@@ -1,0 +1,2 @@
+TROJAN_ACTIVATED ciphertext inverted on all vectors
+/home/claude/ghost-repro/trojans/aes_128/HT1/activate_tb.v:29: $finish called at 352000 (1ps)

@@ -1,0 +1,1 @@
+Design phase: RTL. Activation: internal (magic-address access 0xAA). Effect: information leakage. Location: SRAM controller, added covert output. Characteristics: functional, address-pattern trigger, low overhead.

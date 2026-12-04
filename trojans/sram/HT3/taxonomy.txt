@@ -1,0 +1,1 @@
+Design phase: RTL. Activation: internal (repeated address access). Effect: denial of service. Location: SRAM output datapath. Characteristics: functional, counter trigger, low overhead.

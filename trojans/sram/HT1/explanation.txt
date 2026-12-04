@@ -1,0 +1,1 @@
+A write-counter increments on each write; after 8 writes a sticky corrupt flag latches and every subsequent read returns the bitwise-inverted stored byte. Below the threshold the controller is identical to the clean one. Reset initialises the counter/flag for deterministic pre/post-synthesis behaviour.

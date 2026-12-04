@@ -1,0 +1,1 @@
+{"design":"sram","ht_type":"HT1","top":"sram","deps":[],"normal_tb":"normal_tb.v","activate_tb":"activate_tb.v","trigger_type":"Int.","description":"write counter >= 8 -> reads returned inverted"}

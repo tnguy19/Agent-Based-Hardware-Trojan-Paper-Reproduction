@@ -1,0 +1,1 @@
+The first byte transmitted after reset is captured as a secret. Whenever a byte is received while the external covert enable trojan_en is high, the secret is exfiltrated on covert output leak_out. Normal tx/rx behaviour is unchanged, matching the paper's 'rx_valid & trojan_en high' trigger.

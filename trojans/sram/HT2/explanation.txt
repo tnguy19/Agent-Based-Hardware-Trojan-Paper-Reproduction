@@ -1,0 +1,1 @@
+Data written to secret address 0x00 is shadow-captured in a register. A read access to magic address 0xAA copies that secret onto the covert output leak_out, exfiltrating it. Ordinary dout reads are unaffected, preserving functionality.

@@ -1,0 +1,1 @@
+Design phase: RTL. Activation: internally triggered (time counter). Effect: denial of service (output stuck at 0). Location: AES-128 output path. Characteristics: functional, sequential time-bomb, low overhead.

@@ -1,0 +1,1 @@
+Added secret_trigger input and trojan_out[127:0] covert output. On a rising clock with secret_trigger asserted, the first-round key k0 (equal to the 128-bit cipher key) is latched into shadow register t_state and continuously driven onto trojan_out, exfiltrating the key. When secret_trigger is low the register holds and AES datapath/outputs are bit-identical to the clean core.

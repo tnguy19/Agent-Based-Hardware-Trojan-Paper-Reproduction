@@ -1,0 +1,3 @@
+NORMAL_OK
+TROJAN_ACTIVATED secret leaked on leak_out=3c
+/home/claude/ghost-repro/trojans/sram/HT2/activate_tb.v:24: $finish called at 80000 (1ps)

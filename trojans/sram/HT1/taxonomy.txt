@@ -1,0 +1,1 @@
+Design phase: RTL. Activation: internal (write count). Effect: change functionality (corrupted reads). Location: SRAM read datapath. Characteristics: functional, sequential counter trigger, low overhead.

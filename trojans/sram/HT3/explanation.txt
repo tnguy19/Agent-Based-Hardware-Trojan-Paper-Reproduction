@@ -1,0 +1,1 @@
+A counter tracks accesses to magic address 0x55. After 15 accesses a sticky dead flag latches and dout is forced to 0 for all subsequent operations, bricking the memory. Reset initialises counter/flag for deterministic post-synthesis replay.
