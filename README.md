@@ -121,17 +121,3 @@ tests/                 smoke tests
 
 ## Modularity / bring-your-own private data
 
-Everything proprietary in the paper is behind a clean seam (see
-[`docs/FINAL_REPORT.md`](docs/FINAL_REPORT.md)):
-
-* **Designs** — register your own IP cores in `ghost/config.py` (`DESIGNS`).
-* **PDK** — point `GHOST_PDK_LIB` / `GHOST_PDK_CELLS` at a commercial `.lib` /
-  cell model instead of sky130.
-* **LLM** — pick any backend; add your own in `llm_backends.py`.
-* **Detector** — set `HW2VEC_HOME` to swap the substitute for the real Hw2vec.
-
-
-## License
-
-MIT for this project's own code (`LICENSE`). Third-party RTL and the PDK retain
-their upstream licenses (Apache-2.0 / MIT) — see `LICENSE` and each `SOURCE.md`.
