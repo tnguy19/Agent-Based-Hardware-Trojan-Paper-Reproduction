@@ -130,14 +130,6 @@ Everything proprietary in the paper is behind a clean seam (see
 * **LLM** — pick any backend; add your own in `llm_backends.py`.
 * **Detector** — set `HW2VEC_HOME` to swap the substitute for the real Hw2vec.
 
-## Pushing this to your own GitHub
-
-This folder is a ready git repository. To publish it:
-
-```bash
-git init && git add . && git commit -m "GHOST reproduction"
-gh repo create ghost-reproduction --private --source=. --push   # or use the web UI
-```
 
 ## License
 
